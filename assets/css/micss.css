@@ -1,0 +1,943 @@
+html,
+body {
+    overflow-x: hidden !important;
+}
+
+body .wp-site-blocks,
+body .entry-content,
+body .wp-block-group:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+[class*="wp-block-spectra-container"]>.uagb-container-inner-wrap>* {
+    min-width: 0 !important;
+    max-width: 100% !important;
+}
+
+.post-2864 {
+    padding: 30px 0px !important;
+}
+
+/* =========================================
+   GLOBAL WIDTH AND MARGIN CONTROL (1800px)
+   ========================================= */
+
+/* The banner needs 100% width for its background, but 90% for its content */
+.banner-content {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+}
+
+.banner-content>.uagb-container-inner-wrap {
+    width: 90% !important;
+    max-width: 1800px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+/* The other sections are constrained directly */
+.quienes-somos-box,
+.n-recorrido-container,
+.n-proposito-content,
+.n-consulta-content {
+    width: 80% !important;
+    max-width: 1800px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+@media (max-width: 1440px) {
+
+    .banner-content>.uagb-container-inner-wrap,
+    .quienes-somos-box,
+    .n-recorrido-container,
+    .n-proposito-content,
+    .n-consulta-content {
+        width: 80% !important;
+    }
+}
+
+
+.banner {
+    margin-top: -180px;
+    /* o el alto del header */
+}
+
+.entry-header {
+    display: none !important;
+}
+
+.n-banner-img img {
+    transform: translateY(62px);
+}
+
+/* ------------ Proposito ------------ */
+
+.n-proposito-content {
+    padding: 100px 0px 50px 0px !important;
+    gap: 0px !important;
+    align-items: center !important;
+}
+
+.n-proposito-content-t {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center !important;
+    margin-bottom: 5px !important;
+}
+
+.n-proposito-content-tittle {
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center !important;
+    margin-top: 0 !important;
+    margin-bottom: 60px !important;
+}
+
+.n-proposito-mv {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.n-proposito-mv-tittle {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.n-proposito-mv-p {
+    font-size: 14px;
+}
+
+.n-proposito-box {
+    width: 80% !important;
+    margin: 0 auto !important;
+}
+
+.n-proposito-box>.uagb-container-inner-wrap {
+    display: grid !important;
+    grid-template-columns: repeat(10, 1fr) !important;
+    gap: 90px !important;
+    align-items: center !important;
+}
+
+/* Misión Text (40%) */
+.n-proposito-box>.uagb-container-inner-wrap>.n-proposito-box-text:nth-child(1) {
+    grid-column: span 4 !important;
+}
+
+/* Image 1 (60%) */
+.n-proposito-box>.uagb-container-inner-wrap>.n-proposito-box-img:nth-child(2) {
+    grid-column: span 6 !important;
+}
+
+/* Image 2 (60%) */
+.n-proposito-box>.uagb-container-inner-wrap>.n-proposito-box-img:nth-child(3) {
+    grid-column: span 6 !important;
+}
+
+/* Visión Text (40%) */
+.n-proposito-box>.uagb-container-inner-wrap>.n-proposito-box-text:nth-child(4) {
+    grid-column: span 4 !important;
+}
+
+.n-proposito-box-text {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+}
+
+.n-proposito-box-text * {
+    text-align: left !important;
+    width: 95% !important;
+}
+
+.n-proposito-box-im img {
+    border-radius: 12px !important;
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* ------------ Consulta ------------ */
+
+.n-razones {
+    padding-top: 200px;
+    padding-bottom: 400px;
+}
+
+.n-consulta-tittle {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-top: 0px !important;
+}
+
+.n-consulta-tittle-y {
+    color: #F5A623 !important;
+}
+
+.n-consulta-content {
+    align-items: center;
+    text-align: center;
+}
+
+.n-consulta-box-btn {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 600px !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    margin-top: 30px !important;
+    gap: 20px !important;
+    flex-wrap: wrap !important;
+}
+
+.n-btn-consulta {
+    font-size: 18px;
+    width: 270px !important;
+    max-width: 100% !important;
+    border-radius: 50px !important;
+}
+
+.n-btn-consulta a:hover {
+    transform: translateY(-3px) !important;
+    background-color: #f39c12 !important;
+}
+
+.n-btn-consulta-t {
+    font-size: 18px;
+    width: 270px !important;
+    max-width: 100% !important;
+    border-radius: 50px !important;
+    border: 1px solid #f5a623 !important;
+}
+
+.n-btn-consulta-t:hover {
+    border: none !important;
+}
+
+.n-btn-consulta-t a:hover {
+    background: #F5A623 !important;
+    color: white !important;
+    transform: translateY(-3px) !important;
+}
+
+.n-nombre-consulta-form h2 {
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    color: #1b2e4b !important;
+    margin-bottom: 30px !important;
+}
+
+.n-nombre-consulta-form label {
+    font-size: 18px !important;
+}
+
+/* ------------ Modificaciones Formulario Consulta ------------ */
+.n-consulta-content {
+    margin: 290px auto !important;
+}
+
+.razones-box-content {
+    padding-top: 60px !important;
+    padding-bottom: 0px !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+.razones-box-content>.uagb-container-inner-wrap {
+    justify-content: flex-start !important;
+    align-content: flex-start !important;
+}
+
+.n-consulta-box-btn {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    position: relative !important;
+    z-index: 20 !important;
+}
+
+.form-n-consulta {
+    width: 100% !important;
+    display: block !important;
+}
+
+.form-n-consulta>.uagb-container-inner-wrap {
+    width: 100% !important;
+    display: block !important;
+}
+
+.consulta-form-n {
+    margin-top: 40px !important;
+    margin-bottom: -250px !important;
+    background-color: #ffffff !important;
+    border-radius: 12px !important;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.08) !important;
+    padding: 40px 60px !important;
+    position: relative !important;
+    z-index: 10 !important;
+    width: 90% !important;
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    border: none !important;
+    display: block !important;
+}
+
+.consulta-form-n>.uagb-container-inner-wrap {
+    display: block !important;
+    width: 100% !important;
+}
+
+.n-form-consulta input:not([type="submit"]):not([type="button"]):not([type="radio"]):not([type="checkbox"]),
+.n-form-consulta textarea,
+.n-form-consulta select {
+    background-color: #f4f5f7 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 15px 20px !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.n-form-consulta input:not([type="submit"]):focus,
+.n-form-consulta textarea:focus {
+    outline: none !important;
+    border: none !important;
+    box-shadow: 0 0 0 2px rgba(245, 166, 35, 0.3) !important;
+}
+
+.n-form-consulta label {
+    font-size: 13px !important;
+    color: #4a5568 !important;
+    margin-bottom: 8px !important;
+    display: block !important;
+    font-weight: 500 !important;
+    text-align: start;
+}
+
+.text-form-consulta-n p {
+    font-weight: 100 !important;
+    line-height: 1.3;
+    text-align: start !important;
+    font-size: 14px !important;
+}
+
+.n-form-consulta-tittle h2 {
+    font-size: 24px !important;
+    margin-bottom: 10px !important;
+}
+
+.n-form-consulta .srfm-submit-btn,
+.n-form-consulta button[type="submit"],
+.n-form-consulta input[type="submit"] {
+    background-color: #f5a623 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 50px !important;
+    padding: 15px 40px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    width: fit-content !important;
+    min-width: 280px !important;
+    display: block !important;
+    margin: 30px auto 0 auto !important;
+    text-align: center !important;
+    cursor: pointer !important;
+}
+
+.n-form-consulta .srfm-submit-wrap {
+    text-align: center !important;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+/* Ajustes Responsive para el formulario */
+@media (max-width: 768px) {
+    .consulta-form-n {
+        width: 95% !important;
+        padding: 30px 20px !important;
+    }
+
+    .n-form-consulta .srfm-submit-btn,
+    .n-form-consulta button[type="submit"],
+    .n-form-consulta input[type="submit"] {
+        width: 100% !important;
+    }
+}
+
+/*------------- Banner Styles ------------*/
+.banner-content {
+    overflow: hidden !important;
+    /* Prevents anything inside from breaking the page width */
+    width: 80% !important;
+    box-sizing: border-box !important;
+    padding: 300px 0px 170px 0px !important;
+}
+
+.n-banner-img img {
+    transform: translateY(62px);
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+}
+
+.text-principal {
+    word-break: break-word !important;
+    line-height: 1.2 !important;
+}
+
+/*------------- Responsive ------------*/
+
+/* Propósito Responsive Fix (1200px) */
+@media (max-width: 1200px) {
+    .n-proposito-box-img {
+        display: none !important;
+    }
+
+    .n-proposito-box,
+    .n-proposito-box>.uagb-container-inner-wrap {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    /* Ocultar solo las imágenes grandes decorativas, NO los iconos */
+    .n-banner-img {
+        display: none !important;
+    }
+
+    /* Reducción para la sección Consulta */
+    .n-consulta-tittle {
+        font-size: 25px !important;
+    }
+
+    .n-consulta-box-btn {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 15px !important;
+    }
+
+    .n-btn-consulta,
+    .n-btn-consulta-t {
+        width: 100% !important;
+        max-width: 280px !important;
+        font-size: 16px !important;
+    }
+}
+
+@media (max-width: 768px) {
+
+
+
+    /* Reducción móvil para la sección Consulta */
+    .n-consulta-tittle {
+        font-size: 24px !important;
+        margin-top: 20px !important;
+    }
+
+    .n-consulta-box-btn {
+        gap: 15px !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    .n-btn-consulta,
+    .n-btn-consulta-t {
+        width: 100% !important;
+        max-width: 280px !important;
+        font-size: 14px !important;
+        padding: 12px 15px !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    /* Reducción del Formulario en Móvil */
+    .n-nombre-consulta-form h2 {
+        font-size: 22px !important;
+        margin-bottom: 15px !important;
+    }
+
+    .consulta-form-n {
+        padding: 25px 20px !important;
+        margin-top: 20px !important;
+        margin-bottom: -180px !important;
+    }
+
+    .n-form-consulta input:not([type="submit"]):not([type="button"]):not([type="radio"]):not([type="checkbox"]),
+    .n-form-consulta textarea,
+    .n-form-consulta select {
+        padding: 12px 15px !important;
+        font-size: 14px !important;
+    }
+
+    .n-form-consulta label {
+        font-size: 14px !important;
+    }
+
+}
+
+@media (max-width: 1440px) {
+    .banner-content>.uagb-container-inner-wrap {
+        width: 95% !important;
+    }
+
+    .text-principal {
+        font-size: 40px !important;
+    }
+
+    .n-banner-img img {
+        transform: translateY(70px) !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    .n-banner-img {
+        display: none !important;
+    }
+
+    .banner-content>.uagb-container-inner-wrap {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .hero-content {
+        text-align: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .text-principal {
+        font-size: 2.8rem !important;
+    }
+
+    .banner-pdos {
+        margin: 20px auto !important;
+    }
+
+    .hero-buttons {
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+        gap: 15px !important;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .text-principal {
+        font-size: 2.2rem !important;
+    }
+}
+
+/* =========================================
+   NUESTRO RECORRIDO TIMELINE STYLES
+   ========================================= */
+
+/* Titles Centering */
+.n-recorrido-min-tittle {
+    text-align: center !important;
+    margin-bottom: 5px !important;
+    font-weight: 600 !important;
+    font-size: 20px !important;
+}
+
+.n-recorrido-container {
+    gap: 0px !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.n-recorrido-tittle,
+.n-recorrido-tittle * {
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center !important;
+    margin-top: 0 !important;
+    margin-bottom: 60px !important;
+}
+
+/* Main Container Layout */
+.n-recorrido-content>.uagb-container-inner-wrap {
+    gap: 60px !important;
+    align-items: center !important;
+}
+
+.n-recorrido-content {
+    align-items: center !important;
+}
+
+.n-recorrido-content-iz img {
+    border-radius: 8px !important;
+}
+
+/* Timeline container */
+.n-recorrido-content-de {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+}
+
+/* Individual Timeline Item */
+.content-nosotros-time {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 0 !important;
+    margin-bottom: 0 !important;
+    align-items: stretch !important;
+}
+
+/* Overriding Spectra Inner Wrap for Timeline Items */
+.content-nosotros-time>.uagb-container-inner-wrap {
+    display: flex !important;
+    flex-direction: row !important;
+    width: 100% !important;
+    gap: 0 !important;
+    align-items: stretch !important;
+}
+
+/* Date Box */
+.fecha-nosotros {
+    width: 150px !important;
+    flex-shrink: 0 !important;
+    text-align: left !important;
+    padding-top: 0px !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+}
+
+.fecha-nosotros>.uagb-container-inner-wrap {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+}
+
+.fecha-nosotros p,
+.text-nosotros-actualidad {
+    font-size: 48px !important;
+    font-weight: 800 !important;
+    color: #1B2E4B99 !important;
+    /* Greyish blue */
+    margin: 0 !important;
+    line-height: 1 !important;
+    margin-top: -3px !important;
+}
+
+/* Content Box (Line and Text) */
+.text-nosotros {
+    flex-grow: 1 !important;
+    border-left: 2px solid #d1d8e0 !important;
+    /* Light grey connecting line */
+    padding-left: 35px !important;
+    padding-bottom: 40px !important;
+    position: relative !important;
+    gap: 0px !important;
+}
+
+.text-nosotros>.uagb-container-inner-wrap {
+    width: 100% !important;
+}
+
+/* The Dot */
+.text-nosotros::before {
+    content: "" !important;
+    position: absolute !important;
+    left: -8px !important;
+    /* Centers the 14px dot on the 2px border */
+    top: 5px !important;
+    /* Aligns with the middle of the title */
+    width: 14px !important;
+    height: 14px !important;
+    background-color: #1b2e4b !important;
+    /* Dark blue/black dot */
+    border-radius: 50% !important;
+    z-index: 2 !important;
+}
+
+/* Titles and paragraphs inside the timeline */
+.text-nosotros-title {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    margin-bottom: 10px !important;
+    margin-top: 0 !important;
+}
+
+.text-nosotros-p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    color: #1b2e4b !important;
+}
+
+/* Remove line from the last item */
+.content-nosotros-time:last-child .text-nosotros {
+    border-left-color: transparent !important;
+    padding-bottom: 0 !important;
+}
+
+/* Actualidad specific fix */
+.fecha-nosotros p.text-nosotros-actualidad {
+    margin-left: -130px !important;
+}
+
+.srfm-checkbox-block {
+    margin-bottom: 15px !important;
+}
+
+/* Separación de Checkbox y su Texto */
+.srfm-form-container input[type="checkbox"],
+.n-form-consulta input[type="checkbox"] {
+    margin-right: 12px !important; /* Espacio horizontal saludable */
+    cursor: pointer !important;
+}
+
+.srfm-checkbox-block .srfm-span-wrap,
+.srfm-span-wrap {
+    display: inline-flex !important;
+    align-items: flex-start !important; /* Para que alinee bien si el texto es de varias líneas */
+    gap: 12px !important;
+}
+
+.srfm-checkbox-block .srfm-block-label,
+.srfm-span-wrap .srfm-block-label {
+    padding-left: 4px !important;
+    line-height: 1.4 !important;
+    cursor: pointer !important;
+}
+
+@media (max-width: 1440px) {
+
+    .fecha-nosotros p,
+    .text-nosotros-actualidad {
+        font-size: 30px !important;
+    }
+
+    .fecha-nosotros p.text-nosotros-actualidad {
+        margin-left: -70px !important;
+    }
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+
+    .n-recorrido-content,
+    .n-recorrido-content>.uagb-container-inner-wrap {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 40px !important;
+        align-items: center !important;
+        width: 100% !important;
+    }
+
+    .n-recorrido-content-iz {
+        display: none !important;
+    }
+
+    .n-recorrido-content-de {
+        max-width: 600px !important;
+        margin: 0 auto !important;
+    }
+
+    .fecha-nosotros {
+        width: 90px !important;
+    }
+
+    .fecha-nosotros p {
+        font-size: 28px !important;
+    }
+
+    .fecha-nosotros p.text-nosotros-actualidad {
+        margin-left: -70px !important;
+    }
+
+    .text-nosotros {
+        padding-left: 25px !important;
+    }
+
+    .text-principal {
+        font-size: 28px !important;
+        padding-bottom: 10px !important;
+    }
+
+    .fecha-nosotros p.text-nosotros-actualidad {
+        margin-left: -90px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .fecha-nosotros {
+        width: 80px !important;
+    }
+
+    .fecha-nosotros p {
+        font-size: 24px !important;
+    }
+
+    .text-nosotros-title {
+        font-size: 16px !important;
+    }
+
+    .fecha-nosotros p.text-nosotros-actualidad {
+        margin-left: -48px !important;
+        font-size: 20px !important;
+    }
+
+    .text-nosotros-p {
+        font-size: 13px !important;
+    }
+}
+
+.razones-box {
+    width: 80% !important;
+}
+
+.qs-box-img,
+.qs-box-img img {
+    height: auto !important;
+}
+
+
+@media (max-width: 500px) {
+
+    .text-principal,
+    .n-recorrido-tittle,
+    .n-proposito-content-tittle {
+        font-size: 25px !important;
+        line-height: 1.2 !important;
+    }
+
+    .banner-pdos,
+    .n-recorrido-min-tittle,
+    .n-proposito-content-t {
+        font-size: 12px !important;
+    }
+
+    .text-nosotros-title,
+    .n-proposito-mv,
+    .n-proposito-mv-tittle,
+    .n-consulta-tittle {
+        font-size: 15px !important;
+        line-height: 1.2 !important;
+    }
+
+    .qs-box-p {
+        font-size: 13px !important;
+        line-height: 1.2;
+        text-align: center !important;
+    }
+
+    .n-proposito-mv-p {
+        font-size: 13px !important;
+    }
+}
+
+/* ==========================================================================
+   FORMULARIO: MEJORAS DE USABILIDAD Y CONTRASTE (SELECTS, CHECKBOXES)
+   ========================================================================== */
+
+/* --- 1. Tom Select Dropdowns (Selectores de Servicios, etc.) --- */
+.srfm-form-container .ts-dropdown,
+.ts-dropdown {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+}
+
+/* Texto seleccionado dentro de la caja del campo */
+.srfm-form-container .ts-control,
+.srfm-form-container .ts-control .item,
+.ts-control,
+.ts-control .item {
+    color: #1b2e4b !important; /* Azul oscuro legible en el campo blanco */
+    font-size: 16px !important;
+}
+
+/* Input de búsqueda interno */
+.srfm-form-container .ts-control input,
+.ts-control input {
+    color: #1b2e4b !important;
+}
+
+/* Opciones del menú (Desplegado - Normal) */
+.srfm-form-container .ts-dropdown .option,
+.ts-dropdown .option,
+.ts-dropdown .option[data-selectable] {
+    color: #1b2e4b !important;
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    padding: 10px 15px !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+}
+
+/* Opciones del menú (Desplegado - Hover / Enfoque / Activo) */
+.srfm-form-container .ts-dropdown .option:hover,
+.srfm-form-container .ts-dropdown .option.focused,
+.srfm-form-container .ts-dropdown .option.active,
+.ts-dropdown .option:hover,
+.ts-dropdown .option.focused,
+.ts-dropdown .option.active,
+.ts-dropdown .option[data-selectable]:hover,
+.ts-dropdown .option.focused[data-selectable] {
+    background-color: #F5A623 !important; /* Fondo naranja corporativo */
+    background: #F5A623 !important;
+    color: #ffffff !important; /* Texto blanco ultra-legible */
+}
+
+/* --- 2. Select2 & Native Select Dropdowns (Por si acaso) --- */
+.select2-container--default .select2-results__option {
+    color: #1b2e4b !important;
+    background-color: #ffffff !important;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected],
+.select2-container--default .select2-results__option[aria-selected="true"] {
+    background-color: #F5A623 !important;
+    color: #ffffff !important;
+}
+
+select option,
+select {
+    color: #1b2e4b !important;
+    background-color: #ffffff !important;
+}
+
+/* --- 3. Override Footer Social Icons (Consistencia de marca) --- */
+.site-footer .footer-socials a {
+    color: #ffffff !important;
+    font-size: 1.1rem !important;
+    width: 32px !important;
+    height: 32px !important;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    border-radius: 50% !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.3s ease !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    box-shadow: none !important;
+}
+
+.site-footer .footer-socials a:hover {
+    background: #ffffff !important;
+    color: #212c41 !important;
+    transform: scale(1.08) !important;
+}
+
+.site-footer .footer-socials a i {
+    color: inherit !important;
+    font-size: inherit !important;
+    background: transparent !important;
+}

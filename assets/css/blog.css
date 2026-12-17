@@ -1,0 +1,963 @@
+html,
+body {
+    overflow-x: hidden !important;
+}
+
+body .wp-site-blocks,
+body .entry-content,
+body .wp-block-group:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+[class*="wp-block-spectra-container"]>.uagb-container-inner-wrap>* {
+    min-width: 0 !important;
+    max-width: 100% !important;
+}
+
+.banner {
+    margin-top: -230px;
+    /* o el alto del header */
+}
+
+.banner-content {
+    width: 80% !important;
+    margin: 0 auto !important;
+    max-width: 1800px !important;
+}
+
+.n-banner-img img {
+    transform: translateY(60px) !important;
+}
+
+.post-2929 {
+    padding: 0px !important;
+}
+
+.proyecto-content {
+    padding: 100px 0px 50px 0px !important;
+    width: 80% !important;
+    margin: 0 auto !important;
+    max-width: 1800px !important;
+    gap: 0px !important;
+    align-items: center !important;
+}
+
+
+.proyecto-tittle {
+    font-size: 36px !important;
+    font-weight: 900 !important;
+    padding-bottom: 60px !important;
+    text-align: center !important;
+    width: 100% !important;
+    display: block !important;
+}
+
+.proyecto-text-block {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    flex-direction: row !important;
+}
+
+.proyecto-box-text {
+    gap: 5px !important;
+}
+
+.p-selector-tittle {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.p-selector-subtittle {
+    font-size: 16px;
+    line-height: 1.5 !important;
+}
+
+.n-razones {
+    padding: 0px 0px 400px 0px;
+}
+
+/* GRID */
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    width: 100% !important;
+    flex-basis: 100% !important;
+}
+
+/* CARD */
+.card-proyecto {
+    display: flex !important;
+    flex-direction: column !important;
+    text-decoration: none !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    position: relative !important;
+    background: #1b2e4b !important;
+    transition: transform 0.3s ease !important;
+}
+
+/* IMAGEN */
+.card-img {
+    position: relative !important;
+    width: 100% !important;
+    height: 240px !important;
+    overflow: hidden !important;
+}
+
+.card-img img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+    transition: transform 0.5s ease !important;
+}
+
+/* OVERLAY OSCURO */
+.overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent) !important;
+}
+
+.card-proyecto .overlay {
+    display: none !important;
+}
+
+/* INFO (TEXTO ABAJO) */
+.card-info {
+    position: relative !important;
+    width: 100% !important;
+    padding: 20px 15px !important;
+    color: white !important;
+    text-align: center !important;
+    background: #1b2e4b !important;
+    flex-grow: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+/* TITULO */
+.card-info h3 {
+    font-size: 16px !important;
+    margin: 0 0 8px 0 !important;
+    font-weight: 600 !important;
+    color: white !important;
+}
+
+/* AÑO */
+.card-info p {
+    font-size: 14px !important;
+    margin: 0 !important;
+    opacity: 0.9 !important;
+}
+
+/* HOVER */
+.card-proyecto:hover {
+    transform: translateY(-5px) !important;
+}
+
+.card-proyecto:hover img {
+    transform: scale(1.1) !important;
+}
+
+.box-text-cuadros {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 40px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+.proyecto-box-text {
+    width: 50% !important;
+    text-align: left !important;
+    flex: 1 1 auto !important;
+}
+
+.proyecto-box-box {
+    width: 50% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 15px !important;
+    justify-content: flex-end !important;
+    flex: 1 1 auto !important;
+}
+
+.p-text-green {
+    margin: 0 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+}
+
+/* Ensure tab panels and wrappers respect the container width */
+.proyecto-box-selector,
+.proyecto-content-selector,
+.wp-block-spectra-tabs,
+.uagb-tabs__wrap,
+.wp-block-spectra-tabs-child-tab-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.wp-block-spectra-tabs-child-tab-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 10px 0 !important;
+}
+
+
+.wp-block-spectra-tabs-child-tab-wrapper > * {
+    width: auto !important;
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    background-color: #ffffff !important;
+    color: var(--blog-orange, #f5a623) !important;
+    border: 1px solid var(--blog-orange, #f5a623) !important;
+    border-radius: 50px !important; /* Forma de píldora */
+    padding: 10px 30px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    text-align: center !important;
+    cursor: pointer;
+    box-sizing: border-box !important;
+}
+
+/* Forzar el color del texto interno del botón */
+.wp-block-spectra-tabs-child-tab-wrapper > * *,
+.wp-block-spectra-tabs-child-tab-wrapper > * a {
+    color: var(--blog-orange, #f5a623) !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Estado Activo y Hover */
+.wp-block-spectra-tabs-child-tab-wrapper > [aria-selected="true"],
+.wp-block-spectra-tabs-child-tab-wrapper > *.uagb-tabs__active,
+.wp-block-spectra-tabs-child-tab-wrapper > *.uagb-tab-active,
+.wp-block-spectra-tabs-child-tab-wrapper > *:hover {
+    background-color: var(--blog-orange, #f5a623) !important;
+    color: #ffffff !important;
+    border-color: var(--blog-orange, #f5a623) !important;
+}
+
+/* Color del texto interno en estado activo/hover */
+.wp-block-spectra-tabs-child-tab-wrapper > [aria-selected="true"] *,
+.wp-block-spectra-tabs-child-tab-wrapper > *.uagb-tabs__active *,
+.wp-block-spectra-tabs-child-tab-wrapper > *.uagb-tab-active *,
+.wp-block-spectra-tabs-child-tab-wrapper > *:hover * {
+    color: #ffffff !important;
+}
+
+
+
+
+.proyecto-box-selector {
+    padding: 40px 0 !important;
+}
+
+
+
+
+/* --------------------------------------------------------------------------- */
+
+/* HERO */
+.proyecto-hero {
+    position: relative !important;
+    height: 45vh !important;
+    min-height: 350px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.proyecto-hero img {
+    position: absolute !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+.proyecto-hero .overlay {
+    position: absolute !important;
+    inset: 0 !important;
+}
+
+.hero-content {
+    position: relative !important;
+    z-index: 2 !important;
+    text-align: left !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    padding: 0 20px !important;
+}
+
+.text-tittle-pagextra {
+    font-size: 48px !important;
+    font-weight: 700 !important;
+    width: 80% !important;
+    max-width: 800px !important;
+    margin: 0 auto !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    display: block !important;
+}
+
+
+/* INFO */
+.container {
+    width: 80% !important;
+    max-width: 1800px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+}
+
+.proyecto-info {
+    padding: 80px 0 60px 0 !important;
+    color: #000 !important;
+}
+
+.info-flex {
+    display: flex !important;
+    gap: 10% !important;
+    align-items: flex-start !important;
+}
+
+.info-text {
+    width: 40% !important;
+    color: #000 !important;
+}
+
+.info-img {
+    width: 50% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+}
+
+.info-img img {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 12px !important;
+    object-fit: cover !important;
+}
+
+.info-thumbnails {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 15px !important;
+    margin-top: 10px !important;
+}
+
+.info-thumbnails img {
+    width: auto !important;
+    max-width: 120px !important;
+    height: 80px !important;
+    object-fit: cover !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    transition: transform 0.2s ease !important;
+}
+
+.info-thumbnails img:hover {
+    transform: scale(1.05) !important;
+}
+
+.back {
+    color: #F5A623 !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    display: inline-block !important;
+    margin-bottom: 20px !important;
+    text-transform: uppercase !important;
+}
+
+.info-text h2 {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    margin: 0 0 15px 0 !important;
+    color: #1b2e4b !important;
+}
+
+.info-text h3 {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    margin: 30px 0 15px 0 !important;
+    color: #1b2e4b !important;
+}
+
+.info-text p {
+    font-size: 15px !important;
+    color: #4a5568 !important;
+    line-height: 1.6 !important;
+    margin-bottom: 20px !important;
+}
+
+
+/* IMAGEN GRANDE Y VIDEO */
+.proyecto-imagen-grande {
+    padding: 0 0 80px 0 !important;
+}
+
+.proyecto-imagen-grande img {
+    width: 100% !important;
+    border-radius: 12px !important;
+    height: 500px !important;
+    object-fit: cover !important;
+}
+
+/* VIDEO RESPONSIVE */
+.video-responsive {
+    position: relative !important;
+    padding-bottom: 56.25% !important;
+    /* 16:9 Aspect Ratio */
+    height: 0 !important;
+    overflow: hidden !important;
+    width: 100% !important;
+    border-radius: 12px !important;
+}
+
+.video-responsive iframe,
+.video-responsive object,
+.video-responsive embed {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: 12px !important;
+}
+
+
+/* CTA */
+.proyecto-cta {
+    background: #1b2e4b !important;
+    padding: 30px 0 !important;
+    color: white !important;
+    margin-bottom: 70px;
+}
+
+.proyecto-cta h3,
+.proyecto-cta p {
+    color: white !important;
+}
+
+.cta-flex {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.btn-cta {
+    background: #F5A623 !important;
+    padding: 12px 30px !important;
+    border-radius: 50px !important;
+    color: white !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    transition: background 0.3s ease !important;
+}
+
+.btn-cta:hover {
+    background: #d98d1a !important;
+}
+
+/* CONSULTA SECTION */
+
+.n-consulta-content {
+    width: 100% !important;
+    position: relative !important;
+}
+
+.razones-box-content {
+    background-color: #1b2e4b !important;
+    padding: 120px 20px 280px 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: visible !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.n-consulta-tittle {
+    font-size: 38px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    margin: 0 auto 40px auto !important;
+    max-width: 900px !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+
+.n-consulta-tittle-y {
+    color: #F5A623 !important;
+}
+
+.n-consulta-box-btn {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 25px !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin-bottom: 40px !important;
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+
+.n-consulta-box-btn>* {
+    margin: 0 !important;
+    width: auto !important;
+    flex: 0 1 auto !important;
+}
+
+
+/* Buttons in Spectra */
+.n-btn-consulta .wp-block-spectra-button__link,
+.n-btn-consulta-t .wp-block-spectra-button__link {
+    padding: 14px 40px !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    text-decoration: none !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    transition: all 0.3s ease !important;
+    white-space: nowrap !important;
+}
+
+
+.n-btn-consulta .wp-block-spectra-button__link {
+    background-color: #F5A623 !important;
+    color: #ffffff !important;
+    border: 2px solid #F5A623 !important;
+}
+
+.n-btn-consulta-t .wp-block-spectra-button__link {
+    background-color: transparent !important;
+    color: #F5A623 !important;
+    border: 2px solid #F5A623 !important;
+}
+
+.n-btn-consulta .wp-block-spectra-button__link:hover {
+    background-color: #d98d1a !important;
+    border-color: #d98d1a !important;
+}
+
+.n-btn-consulta-t .wp-block-spectra-button__link:hover {
+    background-color: #F5A623 !important;
+    color: #ffffff !important;
+}
+
+/* FORM CARD */
+.form-n-consulta {
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 60px !important;
+    width: 95% !important;
+    max-width: 1400px !important;
+    min-width: 320px !important;
+    margin: 0 auto !important;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15) !important;
+    position: absolute !important;
+    bottom: -400px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    z-index: 100 !important;
+    box-sizing: border-box !important;
+    display: block !important;
+}
+
+
+.consulta-form-n {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+}
+
+.n-telefono-consulta-form label,
+.n-nombre-consulta-form label,
+.n-asesorar-consulta-form label,
+.text-form-consulta-n p {
+    text-align: start !important;
+}
+
+/* Form Styles - Targeting common SRFM and Spectra form classes */
+.n-form-consulta {
+    width: 100% !important;
+    display: block !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+}
+
+.n-form-consulta .srfm-form-header,
+.n-form-consulta h3,
+.n-form-consulta .uagb-forms-main-label {
+    text-align: center !important;
+    font-size: 26px !important;
+    color: #1b2e4b !important;
+    margin-bottom: 30px !important;
+    font-weight: 700 !important;
+    display: block !important;
+}
+
+
+/* Labels and Inputs */
+.n-form-consulta label {
+    font-size: 14px !important;
+    color: #1b2e4b !important;
+    font-weight: 600 !important;
+    margin-bottom: 10px !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+.n-form-consulta input,
+.n-form-consulta textarea,
+.n-form-consulta select {
+    background-color: #f1f3f6 !important;
+    border: 1px solid transparent !important;
+    border-radius: 10px !important;
+    padding: 15px 20px !important;
+    font-size: 15px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    color: #1b2e4b !important;
+    transition: all 0.3s ease !important;
+    display: block !important;
+    box-sizing: border-box !important;
+}
+
+
+.n-form-consulta input:focus,
+.n-form-consulta textarea:focus {
+    background-color: #ffffff !important;
+    border-color: #F5A623 !important;
+    outline: none !important;
+}
+
+/* Full width for the last field (usually a textarea or message) */
+.n-form-consulta .srfm-field-wrapper>div:last-of-type,
+.n-form-consulta .uagb-forms-grid>div:last-of-type {
+    grid-column: span 2 !important;
+}
+
+/* Submit Button */
+.n-form-consulta .srfm-submit-button,
+.n-form-consulta .uagb-forms-main-submit-button {
+    background-color: #F5A623 !important;
+    color: #ffffff !important;
+    padding: 16px 60px !important;
+    border-radius: 50px !important;
+    font-weight: 700 !important;
+    font-size: 18px !important;
+    border: none !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    display: block !important;
+    margin: 40px auto 0 auto !important;
+    width: fit-content !important;
+    box-shadow: 0 4px 15px rgba(245, 166, 35, 0.3) !important;
+}
+
+.n-form-consulta .srfm-submit-button:hover,
+.n-form-consulta .uagb-forms-main-submit-button:hover {
+    background-color: #d98d1a !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(245, 166, 35, 0.4) !important;
+}
+
+.n-consulta-content {
+    width: 80% !important;
+    max-width: 1800px !important;
+    margin: 0 auto !important;
+}
+
+
+.form-n-consulta {
+    width: 80% !important;
+}
+
+/* Responsive */
+
+@media (max-width: 1440px) {
+    .proyecto-content {
+        width: 80% !important;
+        padding: 80px 0 40px 0 !important;
+    }
+
+    .proyecto-tittle {
+        font-size: 32px !important;
+        padding-bottom: 40px !important;
+    }
+
+    .proyecto-box-text {
+        padding-bottom: 30px !important;
+    }
+
+    .p-selector-tittle {
+        font-size: 18px !important;
+    }
+
+    .p-selector-subtittle {
+        font-size: 14px !important;
+    }
+
+    .proyecto-box-box {
+        gap: 15px !important;
+    }
+
+    .p-text-green {
+        font-size: 14px !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    .info-flex {
+        flex-direction: column !important;
+        gap: 30px !important;
+    }
+
+    .info-text,
+    .info-img {
+        width: 100% !important;
+    }
+
+    .proyecto-imagen-grande img {
+        height: auto !important;
+        min-height: 250px !important;
+    }
+
+    .box-text-cuadros {
+        flex-direction: column !important;
+        gap: 30px !important;
+    }
+
+    .proyecto-box-text,
+    .proyecto-box-box {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    .proyecto-box-box {
+        flex-wrap: nowrap !important;
+        justify-content: flex-start !important;
+        overflow-x: auto !important;
+    }
+
+    .proyecto-box-box>*,
+    .proyecto-box-box>.uagb-container-inner-blocks>* {
+        width: auto !important;
+        flex: 1 1 0% !important;
+        min-width: 120px !important;
+    }
+
+    .wp-block-spectra-tabs-child-tab-wrapper {
+        flex-wrap: wrap !important;
+    }
+
+    .wp-block-spectra-tabs-child-tab-wrapper>* {
+        font-size: 14px !important;
+        padding: 8px 12px !important;
+    }
+
+    .n-consulta-tittle {
+        font-size: 32px !important;
+    }
+
+    .form-n-consulta {
+        width: 90% !important;
+        padding: 40px !important;
+        bottom: -320px !important;
+    }
+
+    .razones-box-content {
+        padding-bottom: 380px !important;
+    }
+
+    /* BANNER RESPONSIVE */
+    .hero-form-box {
+        display: none !important;
+    }
+
+    .banner-content {
+        grid-template-columns: 1fr !important;
+        display: block !important;
+    }
+
+    .hero-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        text-align: center !important;
+        padding: 40px 20px !important;
+    }
+
+    .text-principal {
+        font-size: 36px !important;
+        text-align: center !important;
+    }
+
+    .banner-pdos {
+        text-align: center !important;
+        margin: 0 auto 30px auto !important;
+    }
+
+    .hero-buttons {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 15px !important;
+    }
+
+    .hero-buttons .wp-block-spectra-button {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .wp-block-spectra-tabs-child-tab-wrapper {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+    }
+
+    .text-tittle-pagextra {
+        font-size: 28px !important;
+    }
+
+    .wp-block-spectra-tabs-child-tab-wrapper>* {
+        width: 100% !important;
+    }
+
+    .n-consulta-content {
+        margin-top: 150px !important;
+        /* Separa MUCHO este bloque del bloque de arriba */
+        position: relative !important;
+    }
+
+    .razones-box-content {
+        padding: 150px 20px 480px 20px !important;
+        /* 150px top baja el texto. 480px bottom crea el fondo azul largo debajo de los botones */
+        margin-bottom: 250px !important;
+        /* Espacio debajo de la caja azul para que no tape el footer */
+    }
+
+    .n-consulta-tittle {
+        font-size: 26px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .n-consulta-box-btn {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+
+    .n-btn-consulta .wp-block-spectra-button__link,
+    .n-btn-consulta-t .wp-block-spectra-button__link {
+        width: 100% !important;
+        padding: 12px 20px !important;
+    }
+
+    .form-n-consulta {
+        width: 95% !important;
+        padding: 30px 20px !important;
+        position: absolute !important;
+        bottom: -200px !important;
+        /* El formulario cuelga 200px por fuera de la caja azul */
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        margin: 0 !important;
+        /* Sin márgenes, la posición se controla con absolute */
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+    }
+
+    .n-form-consulta .srfm-form-header,
+    .n-form-consulta h3,
+    .n-form-consulta .uagb-forms-main-label {
+        font-size: 22px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .n-form-consulta .srfm-field-wrapper,
+    .n-form-consulta .uagb-forms-grid,
+    .n-form-consulta form {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+    }
+
+    .n-form-consulta .srfm-field-wrapper>div:last-of-type,
+    .n-form-consulta .uagb-forms-grid>div:last-of-type {
+        grid-column: span 1 !important;
+    }
+
+    .n-form-consulta .srfm-submit-button,
+    .n-form-consulta .uagb-forms-main-submit-button {
+        width: 100% !important;
+        margin-top: 25px !important;
+        padding: 14px 20px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-n-consulta {
+        bottom: -370px !important;
+    }
+}
+
+@media (max-width: 425px) {
+
+    .n-consulta-tittle {
+        font-size: 16px !important;
+    }
+
+    .form-n-consulta {
+        bottom: -400px !important;
+    }
+
+    .n-form-consulta-tittle h2,
+    .n-nombre-consulta-form label,
+    .n-telefono-consulta-form label,
+    .n-asesorar-consulta-form label,
+    .text-form-consulta-n p {
+        font-size: 12px !important;
+    }
+
+    .n-form-consulta-tittle h2 {
+        font-size: 18px !important;
+    }
+
+    .proyecto-tittle {
+        font-size: 25px !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+    }
+
+    .text-tittle-pagextra {
+        font-size: 18px !important;
+    }
+}
